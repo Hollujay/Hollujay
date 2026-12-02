@@ -2,7 +2,7 @@
   Charles Locko | GitHub profile
   A developer-first profile: software engineering, AI-native workflows,
   developer tooling, security, and selected collaborative work.
---><div align="center"><img src="assets/charles-locko-hero.png" alt="Illustrated developer workspace banner for Charles Locko" width="100%" />Charles Locko
+-->Charles Locko
 Software Developer · AI-Native Builder · Open-Source Contributor
 Turning ideas into useful software, and complex problems into clear solutions.
 
