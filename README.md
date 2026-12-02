@@ -1,137 +1,240 @@
-<!--
-  Charles Locko | GitHub profile
-  A developer-first profile: software engineering, AI-native workflows,
-  developer tooling, security, and selected collaborative work.
--->Charles Locko
-Software Developer · AI-Native Builder · Open-Source Contributor
-Turning ideas into useful software, and complex problems into clear solutions.
+<div align="center">
 
-<a href="https://github.com/Hollujay"><img src="https://img.shields.io/badge/GitHub-Hollujay-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/charles-locko-b48762176/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-<a href="mailto:locko.charles@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=45D6C8&center=true&vCenter=true&width=760&lines=Software+Development+%7C+Problem+Solving;AI-native+engineering+%7C+Human-led+judgement;Building+tools%2C+products%2C+and+reliable+systems;Exploring+backend%2C+web%2C+and+protocol+engineering" alt="Animated engineering headline" /></div>👋 Welcome to my world
-I'm Charles Locko, a software developer who enjoys turning ideas into practical, dependable products. I work across software development, backend systems, developer tools, security-conscious engineering, and emerging AI-powered workflows.
+# Charles Locko
 
-I take an AI-native approach to engineering: using modern AI tools as collaborators throughout research, design, implementation, testing, and documentation, while keeping technical judgement, verification, and accountability firmly human-led.
+### Software Developer · AI-Native Builder · Open-Source Contributor
 
-My interests are broad. They include building useful applications, designing reliable systems, improving developer experience, exploring automation, and contributing to open-source projects. Work in the Stellar and Soroban ecosystem is one part of that journey, alongside projects in financial technology, civic technology, and developer infrastructure.
-🧭 What I bring to the table
+**Welcome to my corner of the internet.**  
+I turn ideas into useful software, explore hard technical problems, and build tools that make systems more reliable.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Hollujay-181717?style=flat-square&logo=github)](https://github.com/Hollujay)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/charles-locko-b48762176)
+
+</div>
+
+---
+
+## 👋 A little about me
+
+I'm a software developer who enjoys moving between product ideas, backend systems, developer tools, and technical problem-solving.
+
+I work as an **AI-native developer**: I use AI tools throughout research, planning, implementation, debugging, testing, and documentation, while keeping engineering judgement, verification, and responsibility firmly in the loop.
+
+My interests include:
+
+- **Software engineering:** building useful applications, APIs, command-line tools, and maintainable systems.
+- **AI-assisted development:** using AI as an active part of the engineering workflow, not a substitute for understanding or testing.
+- **Developer infrastructure:** automation, SDKs, testing tools, CI workflows, and engineering productivity.
+- **Security and reliability:** safer defaults, clear trust boundaries, reproducible results, and evidence-led development.
+- **Open source:** collaborating, documenting, reviewing, and contributing to projects with practical value.
+
+Stellar and Soroban are important parts of my work, alongside broader interests in software development, AI, security, and infrastructure.
+
+## 🧩 What I work on
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💻 Software Development</h3>
-      Building applications, APIs, backend services, command-line tools, and maintainable software components.
+
+### 💻 Application & Backend Development
+
+Building applications, APIs, services, and practical software systems.
+
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 AI-Native Engineering</h3>
-      Applying AI-assisted research, coding, testing, analysis, and workflow automation with careful human review.
+
+### 🧠 AI-Native Engineering
+
+Applying AI across the development lifecycle with human review, testing, and validation.
+
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧩 Systems & Developer Tools</h3>
-      Working on SDKs, integrations, protocol tooling, reproducible workflows, and practical developer experiences.
+
+### 🛠️ Developer Tools & Automation
+
+CLIs, SDK integrations, CI workflows, test fixtures, and repeatable processes.
+
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 Quality & Security</h3>
-      Valuing safe defaults, clear trust boundaries, automated tests, verifiable behaviour, and useful documentation.
+
+### 🔐 Security & Reliability
+
+Threat-aware design, protocol analysis, access boundaries, and verifiable behaviour.
+
     </td>
   </tr>
-</table>🚀 Selected projects
-A selection of projects I build, maintain, or contribute to. Some are developed with teams and organisations; the descriptions below reflect the project scope rather than implying sole ownership.
+</table>
+
+## 🚀 Selected projects
+
+A selection of projects I build, maintain, or contribute to. Some are hosted in organisations or shared repositories.
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛠️ <a href="https://github.com/StellarCanary/Protocol-Canary">Stellar Protocol Canary</a></h3>
-      <p>Command-line tooling for rehearsing Stellar protocol upgrades with deterministic compatibility checks across XDR, RPC, and Soroban simulation surfaces.</p>
-      <p><a href="https://github.com/StellarCanary/ProtocolCanary-Fixtures">Fixtures</a> · <a href="https://github.com/StellarCanary/ProtocolCanary-Action">GitHub Action</a> · <a href="https://stellarcanary.github.io/Protocol-Canary/">Docs</a></p>
-      <sub>RUST · PROTOCOL TESTING · CI</sub>
+
+### 01 · StellarCanary
+
+**Protocol compatibility and upgrade testing**
+
+A project family for rehearsing Stellar protocol changes and checking compatibility across XDR, Stellar RPC, and Soroban simulation.
+
+- [Protocol-Canary](https://github.com/StellarCanary/Protocol-Canary)
+- [Canonical fixtures](https://github.com/StellarCanary/ProtocolCanary-Fixtures)
+- [GitHub Action](https://github.com/StellarCanary/ProtocolCanary-Action)
+- [Documentation](https://stellarcanary.github.io/Protocol-Canary/)
+
     </td>
     <td width="50%" valign="top">
-      <h3>🧪 <a href="https://github.com/LedgerWorkbench/stellar-integrity-workbench">Stellar Integrity Workbench</a></h3>
-      <p>Local-first conformance and regression replay that compares independent Go, JavaScript, and Rust decoding paths for already-produced Stellar ledger metadata.</p>
-      <sub>GO · RUST · JAVASCRIPT · XDR</sub>
+
+### 02 · Stellar Integrity Workbench
+
+**Cross-SDK conformance and regression replay**
+
+A local-first workbench for comparing independent decoders against existing Stellar `LedgerCloseMeta` data and producing structured evidence reports.
+
+[Explore repository →](https://github.com/LedgerWorkbench/stellar-integrity-workbench)
+
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔎 <a href="https://github.com/RevokeTrace/revoketrace">RevokeTrace</a></h3>
-      <p>Read-only Rust tooling for forecasting Stellar Classic issuer-authorization changes, with modeled liquidity-pool effects and explicit evidence limitations.</p>
-      <sub>RUST · CLI · FINANCIAL PROTOCOLS</sub>
+
+### 03 · RevokeTrace
+
+**Authorization impact forecasting**
+
+A read-only Rust CLI that evaluates supplied Stellar Classic ledger evidence and models the effects of issuer authorization changes, including CAP-0038 liquidity-pool redemption effects.
+
+[Explore repository →](https://github.com/RevokeTrace/revoketrace)
+
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/QuorumScope/quorumscope-engine">QuorumScope</a></h3>
-      <p>Protocol-aware indexing and analysis for Stellar quorum-freeze state, including transaction preflight checks and impact reporting.</p>
-      <sub>RUST · BACKEND · PROTOCOL ANALYSIS</sub>
+
+### 04 · QuorumScope
+
+**Quorum and account-control analysis**
+
+Tools for inspecting Stellar quorum-freeze state, affected ledger keys, and candidate transaction impact.
+
+[Engine](https://github.com/QuorumScope/quorumscope-engine) · [Console](https://github.com/QuorumScope/quorumscope-console)
+
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/MergeLatch/mergelatch">MergeLatch</a></h3>
-      <p>An early-stage Rust CLI and advisory GitHub Action for identifying security-sensitive repository changes. Current detection coverage includes GitHub Actions workflow risks.</p>
-      <sub>RUST · APPLICATION SECURITY · GITHUB ACTIONS</sub>
+
+### 05 · MergeLatch
+
+**Repository security tooling**
+
+An early-stage Rust CLI and advisory GitHub Action for checking security-sensitive repository changes, including GitHub Actions workflow risks.
+
+[Explore repository →](https://github.com/MergeLatch/mergelatch)
+
     </td>
     <td width="50%" valign="top">
-      <h3>💳 <a href="https://github.com/Hollujay/smart_reversal">SMARTREVERSAL</a></h3>
-      <p>Financial operations software focused on transaction investigation, reconciliation, exception management, and controlled resolution workflows.</p>
-      <sub>GO · PYTHON · TYPESCRIPT · FINTECH</sub>
+
+### 06 · SignerReach
+
+**Offline signer safety analysis**
+
+A CLI for evaluating planned Stellar signer and threshold changes against declared signer-availability scenarios.
+
+[Explore repository →](https://github.com/Hollujay/signerreach)
+
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🗳️ <a href="https://github.com/emarkees/votervoice-naija">VoterVoice Naija</a></h3>
-      <p>A collaborative civic technology project exploring accessible, multilingual, and offline-resilient voter information through voice and USSD experiences. I contribute as part of the project team.</p>
-      <sub>CIVIC TECH · ACCESSIBILITY · COLLABORATION</sub>
+
+### 07 · StellarView TUI
+
+**Terminal-based investigation tools**
+
+A keyboard-driven toolkit for exploring Stellar and Soroban data, decoding XDR information, and navigating related entities.
+
+[Explore repository →](https://github.com/Hollujay/stellarview-tui)
+
     </td>
     <td width="50%" valign="top">
-      <h3>🔑 <a href="https://github.com/Hollujay/signerreach">SignerReach</a></h3>
-      <p>An offline Stellar signer and threshold safety checker that evaluates planned account-control changes against declared signer-availability scenarios.</p>
-      <sub>RUST · CLI · SECURITY</sub>
+
+### 08 · SMARTREVERSAL
+
+**Financial transaction investigation**
+
+A financial operations platform focused on transaction discrepancies, reconciliation, exception management, and controlled resolution workflows.
+
+[Explore repository →](https://github.com/Hollujay/smart_reversal)
+
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⌨️ <a href="https://github.com/Hollujay/stellarview-tui">StellarView TUI</a></h3>
-      <p>A keyboard-driven terminal toolkit for investigating Stellar and Soroban data, decoding XDR information, and navigating related entities.</p>
-      <sub>GO · TERMINAL UI · DEVELOPER TOOLS</sub>
+
+### 09 · VoterVoice Naija
+
+**Inclusive civic technology**
+
+A collaborative project exploring multilingual, accessible, and offline-resilient voter information through voice and USSD-friendly experiences. I contribute as part of the project team.
+
+[Explore repository →](https://github.com/emarkees/votervoice-naija)
+
     </td>
     <td width="50%" valign="top">
-      <h3>✨ More experiments and collaborations</h3>
-      <p>I also explore product ideas and contribute across other repositories. Visit my GitHub repositories to see more of the work in progress.</p>
-      <p><a href="https://github.com/Hollujay?tab=repositories">Browse all repositories →</a></p>
+
+### More work
+
+I also experiment with new ideas, contribute to shared repositories, and build tools around practical engineering problems.
+
+[Browse all repositories →](https://github.com/Hollujay?tab=repositories)
+
     </td>
   </tr>
-</table>🧰 Technologies & tools
-I use different tools depending on the product and engineering problem. These are technologies represented across my work and areas of active development.
-<div align="center">Languages
-<img src="https://skillicons.dev/icons?i=go,rust,ts,js,python,solidity" alt="Go, Rust, TypeScript, JavaScript, Python and Solidity" />Frameworks & platforms
-<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,fastapi,postgres,redis,docker,linux,git,github,githubactions,cloudflare,vercel" alt="Frameworks and platforms" /></div>🧠 How I work
-<table>
-  <tr>
-    <td align="center" width="20%"><h3>01</h3><strong>Explore</strong><br /><sub>Understand the problem.</sub></td>
-    <td align="center" width="20%"><h3>02</h3><strong>Design</strong><br /><sub>Shape a clear approach.</sub></td>
-    <td align="center" width="20%"><h3>03</h3><strong>Build</strong><br /><sub>Implement in small steps.</sub></td>
-    <td align="center" width="20%"><h3>04</h3><strong>Verify</strong><br /><sub>Test and review outcomes.</sub></td>
-    <td align="center" width="20%"><h3>05</h3><strong>Improve</strong><br /><sub>Document and iterate.</sub></td>
-  </tr>
-</table>AI tools are part of my everyday engineering workflow, but generated output is never a substitute for understanding the code, checking behaviour, testing assumptions, and taking responsibility for what ships.
-📈 Find me on GitHub
-<div align="center"><a href="https://github.com/Hollujay?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-181717?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
-<a href="https://github.com/Hollujay?tab=stars"><img src="https://img.shields.io/badge/Explore-Starred%20Projects-DAA520?style=for-the-badge&logo=github" alt="Starred projects" /></a>
-<a href="https://github.com/Hollujay?tab=activity"><img src="https://img.shields.io/badge/View-Activity-2EA44F?style=for-the-badge&logo=github" alt="GitHub activity" /></a>
-</div>🤝 Contact & collaboration
-I'm open to connecting with developers, teams, and organisations working on useful software, thoughtful engineering, AI-enabled products, developer infrastructure, and open-source projects.
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <h3>✉️ Email</h3>
-      <a href="mailto:locko.charles@gmail.com">locko.charles@gmail.com</a>
-    </td>
-    <td width="50%" align="center">
-      <h3>💼 LinkedIn</h3>
-      <a href="https://www.linkedin.com/in/charles-locko-b48762176/">linkedin.com/in/charles-locko</a>
-    </td>
-  </tr>
-</table><div align="center">
-Thanks for stopping by. Let's build something meaningful.
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7657E8,50:087E8B,100:10152B&height=110&section=footer" alt="Decorative footer" width="100%" /></div>
+</table>
+
+## 🧰 Technologies & tools
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=rust,go,ts,js,python&perline=5" alt="Rust, Go, TypeScript, JavaScript and Python" />
+
+**Frameworks, platforms & engineering tools**
+
+<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,postgres,redis,docker,linux,git,github,githubactions,cloudflare,vercel&perline=6" alt="Node.js, React, Next.js, PostgreSQL, Redis, Docker, Linux, Git, GitHub, GitHub Actions, Cloudflare and Vercel" />
+
+</div>
+
+I choose tools based on the problem. My recurring interests include systems programming, backend development, application architecture, protocol libraries, automated testing, developer experience, and security-conscious engineering.
+
+## 📈 GitHub contribution activity
+
+The contribution animation below is generated automatically from my GitHub contribution graph and refreshed by GitHub Actions.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hollujay/Hollujay/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hollujay/Hollujay/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Hollujay/Hollujay/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+## 🤝 Let's connect
+
+I'm open to meaningful collaboration, interesting engineering challenges, and conversations about software, AI, developer tools, and open source.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github)](https://github.com/Hollujay)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/charles-locko-b48762176)
+[![Email](https://img.shields.io/badge/Email-Send%20me%20a%20message-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:locko.charles@gmail.com)
+
+**Email:** [locko.charles@gmail.com](mailto:locko.charles@gmail.com)
+
+**Build thoughtfully. Use AI wisely. Verify what matters.**
+
+</div>
